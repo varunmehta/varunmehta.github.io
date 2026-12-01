@@ -69,6 +69,13 @@ projects: true
 about: true
 blog: true
 
+# photo stories migrated from varunmehtaphotography.blogspot.com (_photography)
+show-photography: true
+
+collections:
+  photography:
+    output: true
+
 # do you want to show the "read time" of the posts?
 read-time: true
 

@@ -1,0 +1,19 @@
+---
+layout: page
+title: Photography
+description: Photo stories from varun mehta photography, 2010-2016.
+---
+<section class="gallery">
+    {% assign photos = site.photography | where_exp: "p", "p.hidden != true" | sort: "date" | reverse %}
+    {% for p in photos %}
+        <a class="tile" href="{{ p.url | relative_url }}">
+            {% if p.cover %}
+                <img loading="lazy" decoding="async" src="{{ p.cover }}" alt="{{ p.title | escape }}" />
+            {% endif %}
+            <span class="caption">
+                <span class="name">{{ p.title }}</span>
+                <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%b %Y" }}</time>
+            </span>
+        </a>
+    {% endfor %}
+</section>

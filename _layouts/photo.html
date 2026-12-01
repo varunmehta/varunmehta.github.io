@@ -1,0 +1,45 @@
+---
+layout: page
+---
+{% comment %}
+  A photography post migrated from Blogger. Photos stay hosted on Flickr and are
+  shown at their own size (up to 1024px), wider than the text column.
+{% endcomment %}
+<h1 class="title">{{ page.title }}</h1>
+
+<span class="date">
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%A. %B %d, %Y" }}</time>
+    {% if page.location %}
+        · <a href="https://www.google.com/maps?q={{ page.geo | replace: ' ', ',' }}" target="_blank" rel="noopener">{{ page.location }}</a>
+    {% endif %}
+</span>
+
+{% if page.labels.size > 0 %}
+    <div class="post-tags">
+        {% for label in page.labels %}<span class="item">{{ label }}</span>{% endfor %}
+    </div>
+{% endif %}
+
+<div class="photo-body">
+{{ content }}
+</div>
+
+{% if page.geo %}
+    {% assign ll = page.geo | replace: ' ', ',' %}
+    <figure class="photo-map">
+        <iframe src="https://www.google.com/maps?q={{ ll }}&amp;z=15&amp;output=embed" title="Map: {{ page.location | escape }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <figcaption><a href="https://www.google.com/maps?q={{ ll }}" target="_blank" rel="noopener">{{ page.location }}</a></figcaption>
+    </figure>
+{% endif %}
+
+{% assign photos = site.photography | where_exp: "p", "p.hidden != true" | sort: "date" | reverse %}
+{% for p in photos %}{% if p.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
+<div class="blog-navigation">
+    {% assign newer = i | minus: 1 %}{% assign older = i | plus: 1 %}
+    {% if older < photos.size %}<a class="prev" href="{{ photos[older].url | relative_url }}">&laquo; {{ photos[older].title }}</a>{% else %}<a class="prev"></a>{% endif %}
+    {% if i > 0 %}<a class="next" href="{{ photos[newer].url | relative_url }}">{{ photos[newer].title }} &raquo;</a>{% endif %}
+</div>
+
+{% if site.show-author %}
+    {% include author.html %}
+{% endif %}

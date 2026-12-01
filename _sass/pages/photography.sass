@@ -1,0 +1,130 @@
+// Photography: gallery list (/photography) and migrated photo posts (_layouts/photo.html)
+
+// --- gallery ---------------------------------------------------------------
+// the gallery is wider than the text column (like the photos), 2 big tiles per row, 1 on phones
+.photography > .gallery
+    width: min(1280px, calc(100vw - 32px))
+    margin-left: calc(50% - min(640px, 50vw - 16px))
+    display: grid
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr))
+    gap: 16px
+    margin-top: 30px
+    margin-bottom: 0
+    padding-top: 40px
+    border-top: 1px solid $epsilon
+
+    > .tile
+        position: relative
+        display: block
+        aspect-ratio: 3 / 2
+        overflow: hidden
+        border-radius: 4px
+        background: linear-gradient(135deg, $beta, $gama)
+        text-decoration: none
+
+        > img
+            width: 100%
+            height: 100%
+            max-height: none
+            object-fit: cover
+            border-radius: 0
+            transition: transform .3s ease-in-out
+
+        > .caption
+            position: absolute
+            left: 0
+            right: 0
+            bottom: 0
+            padding: 40px 14px 12px
+            display: flex
+            flex-direction: column
+            gap: 2px
+            font-size: 1.8rem
+            line-height: 1.3
+            // white text stays readable on light photos: a dark scrim behind it
+            // (≥4.5:1 contrast where the text sits) plus a text shadow as a fallback
+            color: #fff
+            background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, .55) 45%, rgba(0, 0, 0, .8))
+            text-shadow: 0 1px 2px rgba(0, 0, 0, .9), 0 0 6px rgba(0, 0, 0, .6)
+
+            > .name
+                font-weight: 700
+
+            > time
+                font-size: 1.4rem
+                opacity: .85
+
+        &:hover > img,
+        &:focus-visible > img
+            transform: scale(1.04)
+
+// --- photo post --------------------------------------------------------------
+.photo-post
+    > .date > a
+        text-decoration: none
+
+    > .post-tags > .item
+        cursor: default
+
+    // text, photos and map share one column as wide as the photos (up to 1024px,
+    // like the original blog), wider than the site's text column; shrinks on small screens
+    > .photo-body,
+    > .photo-map
+        width: min(1024px, calc(100vw - 32px))
+        margin-left: calc(50% - min(512px, 50vw - 16px))
+
+    > .photo-body
+        line-height: 1.7
+
+        figure.photo
+            margin: 24px 0
+
+            img
+                display: block
+                margin: 0 auto
+                max-width: 100%
+                max-height: none
+                height: auto
+                border-radius: 2px
+
+        // old posts put photos side by side in a table: no data-table styling here
+        table
+            display: table
+            margin: 0 auto
+            border-collapse: separate
+
+            td
+                padding: 0 4px
+                border: 0
+                vertical-align: top
+
+            tbody tr:hover
+                background: none
+
+            figure.photo
+                margin: 8px 0
+
+        iframe
+            display: block
+            max-width: 100%
+            margin: 24px auto
+            border: 0
+
+    > .photo-map
+        margin-top: 40px
+        margin-bottom: 0
+
+        > iframe
+            display: block
+            width: 100%
+            height: 360px
+            border: 0
+            border-radius: 4px
+
+        > figcaption
+            margin-top: 8px
+            font-size: 1.4rem
+            color: $gama
+
+            > a
+                color: inherit
