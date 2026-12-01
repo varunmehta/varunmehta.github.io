@@ -1,0 +1,56 @@
+// Colour palettes as CSS custom properties.
+// Light is the default; dark applies when the OS prefers dark (unless the
+// visitor picked light with the toggle), or when the visitor picked dark.
+
+:root {
+  color-scheme: light;
+  --alpha: #222;
+  --beta: #111;
+  --gama: #575757;
+  --delta: #4b0082;
+  --epsilon: #ededed;
+  --omega: #fff;
+  --zeta: #000;
+  --kappa: #27f36a26;
+  --code-bg: #f5f5f5;
+  --border-color: #e2e2e2;
+}
+
+@mixin dark-palette {
+  color-scheme: dark;
+  --alpha: #d0d0d0;
+  --beta: #ededed;
+  --gama: #a0a0a0;
+  --delta: rgb(129, 140, 248);
+  --epsilon: #222;
+  --omega: #121212;
+  --zeta: #fff;
+  --kappa: #1E2D24;
+  --code-bg: #333;
+  --border-color: #333;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    @include dark-palette;
+  }
+  html:not([data-theme="light"]) {
+    @import "base/syntax-dark";
+  }
+}
+
+:root[data-theme="dark"] {
+  @include dark-palette;
+}
+
+html[data-theme="dark"] {
+  @import "base/syntax-dark";
+}
+
+.theme-toggle {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  color: var(--delta);
+  font: inherit;
+}

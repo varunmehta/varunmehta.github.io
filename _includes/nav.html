@@ -35,5 +35,12 @@
                 <a class="link" href="{% if site.resume-external %}{{ site.resume-url }}{% else %}{{ site.url }}/{{ site.resume-url }}{% endif %}">Résumé</a>
             </li>
         {% endif %}
+
+        <li class="item">
+            <button type="button" class="link theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"
+                onclick="(function(){var r=document.documentElement,cur=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),next=cur==='dark'?'light':'dark';r.setAttribute('data-theme',next);try{localStorage.setItem('theme',next);}catch(e){}})()">
+                <i class="fa-solid fa-circle-half-stroke"></i>
+            </button>
+        </li>
     </ul>
 </nav>
