@@ -88,8 +88,11 @@
                 border-radius: 2px
 
         // old posts put photos side by side in a table: no data-table styling here
+        // equal-width cells so full-size photos scale to fit the grid instead of overflowing
         table
             display: table
+            width: 100%
+            table-layout: fixed
             margin: 0 auto
             border-collapse: separate
 
