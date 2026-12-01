@@ -14,7 +14,7 @@ author: varunmehta
 description: Microservices
 ---
 
-Over the past couple of months, I've been reading a lot about microservices, continuous integration and continuous delivery, multiple deployments in a day. Finally had the opportunity to visit the talk by Adrian Cockroft on microservices at QCon 2014. This has been one of the most detailed an eye opening conversation around microservices. I would recommend everyone to visit the site and know more about it. 
+Over the past couple of months, I've been reading a lot about microservices, continuous integration and continuous delivery, and multiple deployments in a day. I finally had the opportunity to attend the talk by Adrian Cockcroft on microservices at QCon 2014. This has been one of the most detailed and eye-opening conversations around microservices. I would recommend everyone visit the site and learn more about it.
 
 [https://www.infoq.com/presentations/migration-cloud-native/](https://www.infoq.com/presentations/migration-cloud-native/){target:_blank}
 

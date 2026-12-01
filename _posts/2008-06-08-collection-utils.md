@@ -15,12 +15,12 @@ description: CollectionUtils
 
 We had a problem at work today, where we needed to find the difference between two collections and remove the uncommon ones from the first one and add the uncommon ones from the first to the second.
 
-This is related to hibernate add-remove-update for collections. Read here about it
+This is related to Hibernate add-remove-update for collections.
 
 * Set A = {R, G, B} 
 * Set Z = {R, G, Y}
 
-Final Set to the DB is = {R, G, Y}, well looks simple so we just send the second set Z, yeah but the catch is it needs to maintain the instance of A and finally send back A to the hibernate layer again, so all the manipulations happen on it.
+The final set to the DB is {R, G, Y}. Well, it looks simple, so we just send the second set Z. Yeah, but the catch is that it needs to maintain the instance of A and finally send A back to the Hibernate layer again, so all the manipulations happen on it.
 
 Mathematically solving the problem, we need an intersection of A & Z {R, G} and a union of the relative complement of A & Z {R, G } + {Y} = {R, G , Y}
 
@@ -81,7 +81,7 @@ private static void jdkNative(List<Set><String>> all) {
 
 
 ## Internals
-This is what the web and db collection were made up of.
+This is what the web and db collections were made up of.
 
 ### Create Collections
 {% highlight java %}
@@ -132,9 +132,9 @@ public static void main(String[] args) {
 {% endhighlight %}
 
 ## Results
-I ran a performance test on both,
+I ran a performance test on all three:
 * forLoop - 18 ms
 * collectionUtils - 72 ms
 * jdkNative - 5 ms
 
-So avoid using the CollectionUtils. See what is more important: cleaner code or faster code. 
+So avoid using CollectionUtils. Decide what is more important: cleaner code or faster code. 

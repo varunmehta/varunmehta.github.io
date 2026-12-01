@@ -17,7 +17,7 @@ author: varunmehta
 description: Pickleball Referee
 ---
 
-Started playing Pickleball, I always thought, pickleball was an old person sport, but after the first day of playing close to 2 hours, I had aches and soreness in muscles I did not know existed in my lower half of the body. 
+I started playing pickleball. I always thought pickleball was an old person's sport, but after the first day of playing for close to 2 hours, I had aches and soreness in muscles I did not know existed in the lower half of my body.
 
 The most common problem with the game is everyone arguing over whether the ball was in the court or out.
 
@@ -25,7 +25,7 @@ The most common problem with the game is everyone arguing over whether the ball 
 
 ![/assets/images/projects/pickleball/screenshot-with-players.png](/assets/images/projects/pickleball/screenshot-with-players.png)
 
-The idea is to connect 2 Raspberry Pi5 at either ends of the court, attach an AI HAT on top, with a V2 RPi camera, and see if they can act as a referee. I've started with CVAT annotations for the video, and converted a 350 frame video to an annotated dataset for YOLO. 
+The idea is to connect 2 Raspberry Pi 5s at either end of the court, attach an AI HAT on top with a V2 RPi camera, and see if they can act as a referee. I've started with CVAT annotations for the video, and converted a 350-frame video to an annotated dataset for YOLO.
 
 ### CVAT Annotation Samples
 
@@ -88,13 +88,13 @@ train: train.txt
 10 0.551924 0.466981 0.040641 0.118500 4
 ```
 
-I did not have the camera fixed, and was recording the video handheld as I was trying to capture it, so the court and the base moves along with everything else in the video!  To address that issue, I started to look into court mapping and hit upon Homography.
+I did not have the camera fixed and was recording the video handheld, so the court and the base move along with everything else in the video! To address that issue, I started to look into court mapping and hit upon Homography.
 > A homography is a geometric transformation that maps points on one flat plane to corresponding points on another flat plane while keeping straight lines straight.
 
-The project is paused for now, need to spend some time finishing the court mapping, before I get back to it. The other challenge is getting the camera with Pi setup and installed at the court! 
+The project is paused for now; I need to spend some time finishing the court mapping before I get back to it. The other challenge is getting the camera and Pi set up and installed at the court!
 
 ### Next Steps
 
  * Print a Mount for Pi+Camera that can see the court and record the videos
  * Mount the camera at a fixed position.
- * Explore [Roboflow](https://roboflow.com/), and see if that can help my pipeline better.
+ * Explore [Roboflow](https://roboflow.com/) and see if it can improve my pipeline.

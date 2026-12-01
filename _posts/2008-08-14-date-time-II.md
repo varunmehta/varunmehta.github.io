@@ -15,11 +15,11 @@ author: varunmehta
 description: DATETIME vs TIMESTAMP vs DATE & TIME - Part 2 
 ---
 
-Read my first part. 
+Read my first part.
 
-Ok now the test are run and the results are out, I know we are all excited to know them, and I'm equally eager to print them too!!
+OK, now the tests have run and the results are out. I know we are all excited to see them, and I'm equally eager to print them too!!
 
-The test did a simple select * from the tables.
+The test did a simple `select *` from the tables.
 
 {% highlight java %}
   public void fetchAll() throws Exception {

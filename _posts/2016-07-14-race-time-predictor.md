@@ -81,7 +81,7 @@ function convertStoHMS(s) {
 
 <div dir="ltr" style="text-align: left;" trbidi="on">
 
-This race time predictor is based off Peter Reigel's formula for race pace prediction.<br />
+This race time predictor is based on Pete Riegel's formula for race time prediction.<br />
 <a href="https://en.wikipedia.org/wiki/Peter_Riegel#Race_time_prediction">https://en.wikipedia.org/wiki/Peter_Riegel#Race_time_prediction</a><br />
 <br />
 T2 = T1 × (D2÷D1) ^ 1.06<br />
@@ -95,20 +95,20 @@ T2 = T1 × (D2÷D1) ^ 1.06<br />
 <br />
 <b>Example</b><br />
 T1 = 9:28 minutes<br />
-D1 = 1 miles<br />
+D1 = 1 mile<br />
 D2 = 13.1 miles<br />
 <div>
 T2 ~= 2:24:00 (HH:mm:ss)</div>
 <div>
 <br />
 <h2 style="text-align: left;">Calculator</h2>
-I just whipped a quick one up in javascript, there are bunch of them available on the internet, but wanted to write one for my blog :)<br />
+I just whipped up a quick one in JavaScript. There are a bunch of them available on the internet, but I wanted to write one for my blog :)<br />
 <br />
 
 <table>
 <tr><td>Distance Run:</td><td> <input id="d1" type="text" /> </td></tr>
-<tr><td>Time Taken to Run above distance (HH:mm:ss):</td><td>  <input id="t1" type="text" /> </td></tr>
-<tr><td>Next Planned Race distance:</td><td> <input id="d2" type="text" /> </td></tr>
+<tr><td>Time Taken to Run Above Distance (HH:mm:ss):</td><td>  <input id="t1" type="text" /> </td></tr>
+<tr><td>Next Planned Race Distance:</td><td> <input id="d2" type="text" /> </td></tr>
 <tr><td colspan="2"><input onclick="predictRacePace()" type="button" value="Calculate Pace" /> </td></tr>
 
 <tr><td colspan="2">

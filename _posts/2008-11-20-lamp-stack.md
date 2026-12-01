@@ -17,23 +17,23 @@ author: varunmehta
 description: Agile environment using virtualization
 ---
 
-This is an old post I had written on google docs, before VMware Server was free for the general user. Thought could be still more relevant to the general developer for testing in Linux environment. VMPlayer I believe is lighter than VMware Server.
+This is an old post I had written on Google Docs, before VMware Server was free for the general user. I thought it could still be relevant to the general developer for testing in a Linux environment. VMPlayer, I believe, is lighter than VMware Server.
 
-There are 2 stages of setting up the development & testing environment for yourself. The preferred work environment is Linux. If you already on Linux then you can safely skip Stage I, you can directly proceed to Stage II, also if you have Linux already installed, just cross check if you have the LAMP (Linux + Apache + MySQL + PHP) server installed.
+There are 2 stages of setting up the development & testing environment for yourself. The preferred work environment is Linux. If you are already on Linux, then you can safely skip Stage I and directly proceed to Stage II. Also, if you have Linux already installed, just cross-check if you have the LAMP (Linux + Apache + MySQL + PHP) server installed.
 
 ## Pre Installation Software Download Links
 * [VMPlayer](http://www.vmware.com/download/player/)
 * [Ubuntu](http://www.ubuntu.com/getubuntu/download)
 
 ### STAGE I: Setting up Ubuntu on VMWare.
-* Download Ubuntu/Xubuntu/Kubuntu Desktop edition ISO, what ever you like... all the same just different file-managers (Gnome/Xfe/KDE resp.). If you are comfortable with command line, then you can also install the Server edition with no XWindows and only commandline.
+* Download Ubuntu/Xubuntu/Kubuntu Desktop edition ISO, whatever you like... all the same, just different desktop environments (Gnome/Xfce/KDE resp.). If you are comfortable with the command line, then you can also install the Server edition with no X Window System and only the command line.
 * Download and install VMPlayer for your system.
-* Download qemu for your operating system and extract in any directory you like.
-* Open your commandline to go ahead to bin folder of qemu and type
+* Download qemu for your operating system and extract it in any directory you like.
+* Open your command line, go to the bin folder of qemu and type
 ```qemu-img create -f vmdk ubuntu.vmdk 3G
 ```
-* Here we are creating a 3GB, virtual hard drive in VMWare format. This file will now act as our hard drive for VMWare to install an OS on it. The name of the file is ubuntu.vmdk, you can name it what ever you wish to.
-* Now the main vmx file (The VMWare configuration file). change the highlighted paths as per your system.
+* Here we are creating a 3GB virtual hard drive in VMWare format. This file will now act as our hard drive for VMWare to install an OS on it. The name of the file is ubuntu.vmdk; you can name it whatever you wish.
+* Now the main vmx file (the VMWare configuration file). Change the highlighted paths as per your system.
  
  {% highlight bash %}
  #!/usr/bin/vmware
@@ -83,22 +83,22 @@ tools.remindInstall = "TRUE"
 usb.autoConnect.device0 = ""
 {% endhighlight%}
 
-* After setting all the paths correctly, if you have VMPlayer installed, just save the vmx file, (call it ubuntu.vmx) and double click on the file.
-* If all the paths are set correctly, the VMPlayer will boot up the virtual drive and show the ubuntu installation menu. This is easier than windows a million times.
-* At the end of the installation (server or desktop) the process will ask you, if you want to install LAMP server. Select it and let it install the LAMP server.
+* After setting all the paths correctly, if you have VMPlayer installed, just save the vmx file (call it ubuntu.vmx) and double-click on the file.
+* If all the paths are set correctly, the VMPlayer will boot up the virtual drive and show the Ubuntu installation menu. This is a million times easier than Windows.
+* At the end of the installation (server or desktop) the process will ask you if you want to install the LAMP server. Select it and let it install the LAMP server.
 * Reboot the system, and you are good to go. You have successfully installed Ubuntu on VMWare.
 
 ### STAGE II: Check the configuration setup of Apache/MySQL/PHP
 
-Now we'll check if PHP and Apache have been successfully installed on your system. Go the /var/www folder, you should be seeing a apache2-default folder out there. If you see these then apache seems to be installed. Just open the browser and type http://localhost you should be able to see the apache-default folder over there. If you a receive a page not found then apache is not running or installed properly.
+Now we'll check if PHP and Apache have been successfully installed on your system. Go to the /var/www folder; you should see an apache2-default folder there. If you see it, then Apache seems to be installed. Just open the browser and type http://localhost, and you should be able to see the apache2-default folder there. If you receive a page not found, then Apache is not running or not installed properly.
 
-If things look good, next stage is to check PHP installation. Create a file named index.php and type the following there.
+If things look good, the next stage is to check the PHP installation. Create a file named index.php and type the following there.
 
 ```
  <?php phpinfo(); ?> 
  ```
 
-Just refresh the localhost (place the file in /var/www) That should give you loads of PHP info on the screen in blue, purple and a huge table. If that happens you are good to go!!! Else something is wrong!!!.
+Just refresh localhost (place the file in /var/www). That should give you loads of PHP info on the screen in blue, purple and a huge table. If that happens you are good to go!!! Else something is wrong!!!
 
 #### MySQL Check
 Open the command line and type
@@ -106,9 +106,9 @@ Open the command line and type
 ```mysql -uroot
 ```
 
-If it opens up with a mysql> prompt then it's good else something is wrong. Your mysql password is blank.
+If it opens up with a mysql> prompt, then it's good; else something is wrong. Your mysql password is blank.
 
-If all sounds good, now go to Stage III
+If all sounds good, now go to Stage III.
 
 ### STAGE III: Applications to setup.
 
@@ -116,6 +116,6 @@ Download
  * JOOMLA
  * WORDPRESS
 
-Extract them to the `/var/www` folders and access them using [http://localhost/joomla](http://localhost/joomla) and [http://localhost/wordpress](http://localhost/wordpress) respectively if you extracting them to the folders on these names.
+Extract them to the `/var/www` folders and access them using [http://localhost/joomla](http://localhost/joomla) and [http://localhost/wordpress](http://localhost/wordpress) respectively, if you are extracting them to folders with these names.
 
-How to go about setting them, start the index.php or read the readme file and you should be good to go.
+To set them up, start the index.php or read the readme file, and you should be good to go.

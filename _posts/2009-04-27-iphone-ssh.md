@@ -15,19 +15,19 @@ author: varunmehta
 description: SSH into Jailbroken iPhone
 ---
 
-It's been some time the iPhone jailbreak is available, and there are many posts available online. But I wanted to boast about my jailbroken version. Here are a few screenshots.
+The iPhone jailbreak has been available for some time, and there are many posts online. But I wanted to boast about my jailbroken version. Here are a few screenshots.
 
 ![ssh_01](/assets/images/posts/iphone-ssh_01.png)
 
-First the unix version; 
+First, the Unix version:
 ``` 
 uname -a 
 ``` 
 
-After that I wanted to use some standard unix commands, but they were not available. When using Cydia, I saw some `apt-get` being executed; so tried it and installed `top`
+After that, I wanted to use some standard Unix commands, but they were not available. When using Cydia, I saw some `apt-get` being executed, so I tried it and installed `top`.
 
 ![ssh_02](/assets/images/posts/iphone-ssh_02.png)
 
-I started MobileSafari to check if was realtime, or it popped up in ms on this screen.
+I started MobileSafari to check if it was real-time, and it popped up on this screen within milliseconds.
 
-I was bored over the weekend and decided to jailbreak it, and was wondering; "What kept me away from it!!"
+I was bored over the weekend and decided to jailbreak it, and was left wondering, "What kept me away from it!!"

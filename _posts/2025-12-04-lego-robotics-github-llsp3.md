@@ -17,10 +17,10 @@ author: varunmehta
 description: Extract the SVG from llsp3, and embed in README file.
 ---
 
-Under the [repository](https://github.com/varunmehta/73461-2025), I've added a simple github workflow file [`extract_svg.yml`](https://github.com/varunmehta/73461-2025/blob/main/.github/workflows/extract-svg.yml) file.
+Under the [repository](https://github.com/varunmehta/73461-2025), I've added a simple GitHub workflow file, [`extract_svg.yml`](https://github.com/varunmehta/73461-2025/blob/main/.github/workflows/extract-svg.yml).
 
 ## Extract SVG from LLSP3
-The workflow is triggered only when the llsp3 files, in this case under the path `block/PantheraTech.llsp3` is changed 
+The workflow is triggered only when the llsp3 file (in this case, under the path `block/PantheraTech.llsp3`) is changed.
 ```
 on:
   push:
@@ -28,7 +28,7 @@ on:
       - 'block/PantheraTech.llsp3'  # Triggers when PantheraTech.llsp3 is pushed
 ```
 
-Check if `llsp3` file has changed, 
+Check if the `llsp3` file has changed:
 ```
       - name: Get changed LLSP3 files
         id: changed-files
@@ -38,7 +38,7 @@ Check if `llsp3` file has changed,
             block/PantheraTech.llsp3
 ```
 
-Extract the svg file from the `llsp3` (`zip`) file
+Extract the SVG file from the `llsp3` (`zip`) file:
 ```
       - name: Extract SVG from LLSP3
         if: steps.changed-files.outputs.any_changed == 'true'
@@ -74,7 +74,7 @@ Extract the svg file from the `llsp3` (`zip`) file
           rm -rf "$temp_dir"
 ```
 
-The extracted svg file is then committed back to the repository. For `github-actions[bot]` to commit changes, you need to enable **Workflow Permissions**, read more below about it.    
+The extracted SVG file is then committed back to the repository. For `github-actions[bot]` to commit changes, you need to enable **Workflow Permissions**; read more about it below.
 ```
       - name: Commit and push changes
         if: steps.changed-files.outputs.any_changed == 'true'
@@ -94,22 +94,22 @@ The extracted svg file is then committed back to the repository. For `github-act
 ```
 
 ### Enable permissions for automation
-For the `github-actions[bot]` to commit changes back to the repo, you need to enable additional permissions. Follow the steps below
+For the `github-actions[bot]` to commit changes back to the repo, you need to enable additional permissions. Follow the steps below:
 
  * Go to your repo's settings
  * Click on the 'Actions' category on the left side that is under 'Code and automation' 
  * Scroll down to 'Workflow permissions' 
  * Select 'Read and write permissions'
- * Click 'Allow Github Actions to create and approve pull requests'
+ * Click 'Allow GitHub Actions to create and approve pull requests'
  * Click 'Save.'
 
 ### One potential issue
-The only drawback with this workflow is when the users try to commit the new file, they need to do a pull before they commit changes even though they are the single machine commit (all kids work off the same machine)
+The only drawback with this workflow is that when users try to commit a new file, they need to do a pull before they commit changes, even though all commits come from a single machine (all the kids work off the same machine).
 
-## Display svg on `README.md`
+## Display SVG on `README.md`
 Under the `README.md`, the SVG file is embedded as a regular image file.
 ```
 ![/block/PantheraTech.svg](/block/PantheraTech.svg?raw=true)
 ```
 
-Feel free to copy `extract_svg.yml` and fit it for your repo.
+Feel free to copy `extract_svg.yml` and adapt it for your repo.

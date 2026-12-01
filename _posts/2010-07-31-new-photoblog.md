@@ -12,13 +12,13 @@ category: blog
 author: varunmehta
 description: New Photo Blog
 ---
-I moved out of my [old photography blog](http://varunphotography.blogspot.com/) and started a [new one](http://varunmehtaphotography.blogspot.com/)!
+I moved on from my [old photography blog](http://varunphotography.blogspot.com/) and started a [new one](http://varunmehtaphotography.blogspot.com/)!
 
-My Sony DSC-S60 was getting old, and I have laid my hands on a fresh new DSLR, Canon 50D. Picked up the default 28-135mm/3.5-5.6f lens with a 50mm/1.8f.
+My Sony DSC-S60 was getting old, and I have laid my hands on a fresh new DSLR, Canon 50D. I picked up the default 28-135mm f/3.5-5.6 lens with a 50mm f/1.8.
 
-Starting this dedicated blog to keep this more personal and technical, and that exclusively about photography. Hope to checkout some awesome posts out there!
+I'm starting this dedicated blog to keep it more personal and technical, and exclusively about photography. Hope to put out some awesome posts there!
 
-The photographs will be hosted on flickr and then embedded on the pages. I don't trust blogger to do justice with the pics.
+The photographs will be hosted on Flickr and then embedded in the pages. I don't trust Blogger to do justice to the pics.
 
 [https://www.flickr.com/photos/varunmehta/](https://www.flickr.com/photos/varunmehta/)
 

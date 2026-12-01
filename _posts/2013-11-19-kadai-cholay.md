@@ -40,8 +40,8 @@ description: Dinner ideas, Indian Food
 - 2 dried red chillies
 
 ## Directions:
-- Soak the chana’s overnight or at least 6 hours 
-- Put the chanas in Pressure Cooker, with 3 cups of water and salt. Tie tea leaves and dried amla in a small potli and add to cooker. Cook till soft, discard potli
+- Soak the chanas overnight or for at least 6 hours
+- Put the chanas in a pressure cooker with 3 cups of water and salt. Tie tea leaves and dried amla in a small potli and add to cooker. Cook till soft, then discard the potli.
 - Grind all the ingredients of channa masala to a coarse paste
 - Heat 3 tablespoon oil in a kadai
 - Add jeera seeds

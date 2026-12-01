@@ -16,7 +16,7 @@ description: Dinner ideas, Indian food
 
 Over the past decade of cooking, I've collected a few recipes. I'm going to start documenting them here!
 
-Saag is a mixture of two basic green leaves, Spinach & Broccoli Rabe. Broccoli Rabe can get bitter to eat. Modifying ratios of Spinach to Broccoli Rabe can help ease the bitterness. The ideal ratio is 2:1 (2 bunches of Spinach and 1 of Broccoli Rabe)
+Saag is a mixture of two basic greens: spinach & broccoli rabe. Broccoli rabe can be bitter to eat. Modifying the ratio of spinach to broccoli rabe can help ease the bitterness. The ideal ratio is 2:1 (2 bunches of spinach and 1 of broccoli rabe).
 
 ## Ingredients
 - 2 bunches of spinach
@@ -35,10 +35,10 @@ Saag is a mixture of two basic green leaves, Spinach & Broccoli Rabe. Broccoli R
 - Salt to taste
 
 ## Directions
-- Clean fresh green leaves nicely double strain. (Avoid using baby spinach)
+- Clean the fresh green leaves nicely and double strain. (Avoid using baby spinach.)
 - Put the green chilies, turnips, broccoli rabe and spinach into an instant pot (no need to add water). 
 - Cook for 10 minutes. Natural Release 
-- Remove the mixture and blend it 5-7 seconds. 
+- Remove the mixture and blend it for 5-7 seconds.
   - You are not trying to make a smoothie, just break up the big pieces.
 
 ### Tadka (Tempering)

@@ -15,7 +15,7 @@ category: blog
 author: varunmehta
 description: Agile or Adhoc
 ---
-I wanted to hot link to an old post by [Simon Brown](https://simonbrown.je/), but I believe he's dropped his old blog. I'm copy pasting the old post here, with link to the original post.
+I wanted to hotlink to an old post by [Simon Brown](https://simonbrown.je/), but I believe he's dropped his old blog. I'm copy-pasting the old post here, with a link to the original post.
 
 > In the vast majority of cases where these phrases are used, agile has mistakenly been used to mean that the development process in use is ad hoc or even non-existent. It's not hard to get to the bottom of what people mean by agile, particularly in interviews, with a few simple questions. Usually, the flow of conversation goes something like this.  
 &nbsp;  
